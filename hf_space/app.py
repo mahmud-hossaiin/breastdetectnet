@@ -10,7 +10,7 @@ import keras
 import numpy as np
 from huggingface_hub import hf_hub_download
 
-MODEL_REPO = os.environ.get("MODEL_REPO", "YOUR_HF_USERNAME/breastdetectnet")
+MODEL_REPO = os.environ.get("MODEL_REPO", "mahmud-hossaiin/breastdetectnet")
 CLASS_NAMES = ("benign", "malignant", "normal")
 
 model = keras.saving.load_model(hf_hub_download(MODEL_REPO, "breastdetectnet.keras"))

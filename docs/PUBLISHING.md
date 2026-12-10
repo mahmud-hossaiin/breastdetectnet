@@ -12,8 +12,7 @@ How the pieces fit together:
 
 Do the steps in this order: results come from Kaggle, and the Hugging Face upload needs those results.
 
-Replace `mahmud-hossaiin`, `YOUR_HF_USERNAME` and `YOUR_KAGGLE_USERNAME` across the repo first
-(`grep -rn YOUR_ .`).
+Replace `mahmud-hossaiin`, `mahmud-hossaiin` and `mahmudhossainb1745` across the repo first
 
 ## 1. GitHub (about 30 minutes)
 
@@ -52,7 +51,7 @@ discussion page and link your notebook.
    pip install huggingface_hub
    huggingface-cli login
    python scripts/push_to_hub.py --model runs/clean/breastdetectnet/seed0/best.keras \
-       --run-dir runs/clean/breastdetectnet/seed0 --repo YOUR_HF_USERNAME/breastdetectnet
+       --run-dir runs/clean/breastdetectnet/seed0 --repo mahmud-hossaiin/breastdetectnet
    ```
 3. Create the demo: **New → Space**, name `breastdetectnet`, SDK **Gradio**, free CPU hardware.
    Upload the three files in `hf_space/` (`app.py`, `requirements.txt`, `README.md`). If your model repo

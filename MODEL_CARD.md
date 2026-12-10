@@ -22,7 +22,7 @@ as **benign**, **malignant** or **normal**. Trained on the public BUSI dataset.
 
 - **Developer:** Mahmud Hossain (MSc Data Science project, Middlesex University London, supervised by Dr Ali Khoshkholghi)
 - **Code:** https://github.com/mahmud-hossaiin/breastdetectnet
-- **Demo:** https://huggingface.co/spaces/YOUR_HF_USERNAME/breastdetectnet
+- **Demo:** https://huggingface.co/spaces/mahmud-hossaiin/breastdetectnet
 - **Licence:** MIT (code and weights). The BUSI images keep their own terms.
 
 ## Model details
@@ -77,7 +77,7 @@ import keras, numpy as np
 from huggingface_hub import hf_hub_download
 from PIL import Image
 
-model = keras.saving.load_model(hf_hub_download("YOUR_HF_USERNAME/breastdetectnet", "breastdetectnet.keras"))
+model = keras.saving.load_model(hf_hub_download("mahmud-hossaiin/breastdetectnet", "breastdetectnet.keras"))
 x = np.asarray(Image.open("scan.png").convert("RGB").resize((224, 224)), dtype="float32")[None] / 255.0
 print(dict(zip(["benign", "malignant", "normal"], model.predict(x)[0])))
 ```

@@ -2,7 +2,7 @@
 
     huggingface-cli login            # once, with a write token
     python scripts/push_to_hub.py --model runs/clean/breastdetectnet/seed0/best.keras \
-        --run-dir runs/clean/breastdetectnet/seed0 --repo YOUR_HF_USERNAME/breastdetectnet
+        --run-dir runs/clean/breastdetectnet/seed0 --repo mahmud-hossaiin/breastdetectnet
 """
 
 import argparse

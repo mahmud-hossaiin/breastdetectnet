@@ -6,9 +6,9 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras%203-orange)
 <!-- Add once published:
-[![Hugging Face Model](https://img.shields.io/badge/🤗%20Model-breastdetectnet-yellow)](https://huggingface.co/YOUR_HF_USERNAME/breastdetectnet)
-[![Hugging Face Space](https://img.shields.io/badge/🤗%20Demo-Space-yellow)](https://huggingface.co/spaces/YOUR_HF_USERNAME/breastdetectnet)
-[![Kaggle](https://img.shields.io/badge/Kaggle-notebook-20BEFF)](https://www.kaggle.com/code/YOUR_KAGGLE_USERNAME/breastdetectnet-busi-benchmark)
+[![Hugging Face Model](https://img.shields.io/badge/🤗%20Model-breastdetectnet-yellow)](https://huggingface.co/mahmud-hossaiin/breastdetectnet)
+[![Hugging Face Space](https://img.shields.io/badge/🤗%20Demo-Space-yellow)](https://huggingface.co/spaces/mahmud-hossaiin/breastdetectnet)
+[![Kaggle](https://img.shields.io/badge/Kaggle-notebook-20BEFF)](https://www.kaggle.com/code/mahmudhossainb1745/breastdetectnet-busi-benchmark)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 -->
 
