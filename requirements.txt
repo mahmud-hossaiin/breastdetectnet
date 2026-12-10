@@ -1,0 +1,10 @@
+# Tested with Python 3.11, TensorFlow 2.22 (CPU) and Keras 3.
+tensorflow>=2.16
+keras>=3.0
+numpy
+pandas
+scikit-learn
+matplotlib
+pyyaml
+huggingface_hub>=0.23
+pytest

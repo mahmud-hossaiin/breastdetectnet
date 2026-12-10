@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "BreastDetectNet: An Inception-Module CNN for Breast Cancer Classification from Ultrasound Images"
+type: software
+authors:
+  - family-names: Hossain
+    given-names: Mahmud
+    affiliation: "Middlesex University London"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add once you create your ORCID iD
+version: 1.0.0
+date-released: "2025-02-11"
+license: MIT
+repository-code: "https://github.com/YOUR_GITHUB_USERNAME/breastdetectnet"
+keywords:
+  - breast cancer
+  - ultrasound
+  - deep learning
+  - convolutional neural network
+  - inception module
+  - medical image classification
+  - BUSI
+references:
+  - type: article
+    title: "Dataset of breast ultrasound images"
+    authors:
+      - family-names: Al-Dhabyani
+        given-names: Walid
+      - family-names: Gomaa
+        given-names: Mohammed
+      - family-names: Khaled
+        given-names: Hussien
+      - family-names: Fahmy
+        given-names: Aly
+    journal: "Data in Brief"
+    volume: 28
+    start: 104863
+    year: 2020
+    doi: "10.1016/j.dib.2019.104863"

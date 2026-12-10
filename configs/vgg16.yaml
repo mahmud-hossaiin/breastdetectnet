@@ -1,0 +1,12 @@
+# Transfer-learning baseline (ImageNet weights, full fine-tuning).
+# Values marked ASSUMPTION were not reported in the thesis.
+model: vgg16
+protocol: clean          # clean = original images only (recommended); thesis = original protocol incl. masks
+seed: 42
+image_size: 224          # thesis
+batch_size: 16           # thesis
+epochs: 30               # thesis
+learning_rate: 0.0001       # ASSUMPTION (optimizer: Adam, also an assumption)
+lr_patience: 3           # ReduceLROnPlateau patience, ASSUMPTION (callback itself is from thesis)
+early_stop_patience: 10  # ASSUMPTION (thesis mentions early stopping, no patience given)
+class_weighting: false   # thesis did not use it; set true to address the benign-heavy imbalance
