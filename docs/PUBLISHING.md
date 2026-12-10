@@ -12,8 +12,6 @@ How the pieces fit together:
 
 Do the steps in this order: results come from Kaggle, and the Hugging Face upload needs those results.
 
-Replace `mahmud-hossaiin`, `mahmud-hossaiin` and `mahmudhossainb1745` across the repo first
-
 ## 1. GitHub (about 30 minutes)
 
 1. Create a free account at github.com with a professional username (e.g. `mahmud-hossain`).
