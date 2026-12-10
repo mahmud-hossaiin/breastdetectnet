@@ -32,7 +32,7 @@ demo = gr.Interface(
     description=(
         "Inception-style CNN (2.8M parameters) trained on the public BUSI dataset to sort "
         "ultrasound images into benign, malignant or normal. **Research demo only: not a "
-        "medical device and not for diagnosis.** Code: https://github.com/YOUR_GITHUB_USERNAME/breastdetectnet"
+        "medical device and not for diagnosis.** Code: https://github.com/mahmud-hossaiin/breastdetectnet"
     ),
     flagging_mode="never",
 )

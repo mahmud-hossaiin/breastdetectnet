@@ -79,7 +79,7 @@ sensitivity is the number to improve.
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/breastdetectnet.git
+git clone https://github.com/mahmud-hossaiin/breastdetectnet.git
 cd breastdetectnet
 pip install -e ".[dev]"
 pytest -q                                  # checks the architecture matches the report
@@ -139,7 +139,7 @@ If this code helps your work, please cite it (GitHub's "Cite this repository" bu
   author = {Hossain, Mahmud},
   title  = {BreastDetectNet: An Inception-Module CNN for Breast Cancer Classification from Ultrasound Images},
   year   = {2025},
-  url    = {https://github.com/YOUR_GITHUB_USERNAME/breastdetectnet}
+  url    = {https://github.com/mahmud-hossaiin/breastdetectnet}
 }
 ```
 

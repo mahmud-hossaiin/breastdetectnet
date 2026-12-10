@@ -12,7 +12,7 @@ How the pieces fit together:
 
 Do the steps in this order: results come from Kaggle, and the Hugging Face upload needs those results.
 
-Replace `YOUR_GITHUB_USERNAME`, `YOUR_HF_USERNAME` and `YOUR_KAGGLE_USERNAME` across the repo first
+Replace `mahmud-hossaiin`, `YOUR_HF_USERNAME` and `YOUR_KAGGLE_USERNAME` across the repo first
 (`grep -rn YOUR_ .`).
 
 ## 1. GitHub (about 30 minutes)
@@ -23,7 +23,7 @@ Replace `YOUR_GITHUB_USERNAME`, `YOUR_HF_USERNAME` and `YOUR_KAGGLE_USERNAME` ac
 4. Push:
    ```bash
    cd breastdetectnet
-   git remote add origin https://github.com/YOUR_GITHUB_USERNAME/breastdetectnet.git
+   git remote add origin https://github.com/mahmud-hossaiin/breastdetectnet.git
    git push -u origin main
    ```
 5. On the repo page: add a description, the topics `deep-learning`, `medical-imaging`, `breast-cancer`,

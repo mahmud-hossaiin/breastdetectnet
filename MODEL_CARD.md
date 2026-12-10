@@ -21,7 +21,7 @@ as **benign**, **malignant** or **normal**. Trained on the public BUSI dataset.
 > not be used to diagnose, screen or treat anyone.
 
 - **Developer:** Mahmud Hossain (MSc Data Science project, Middlesex University London, supervised by Dr Ali Khoshkholghi)
-- **Code:** https://github.com/YOUR_GITHUB_USERNAME/breastdetectnet
+- **Code:** https://github.com/mahmud-hossaiin/breastdetectnet
 - **Demo:** https://huggingface.co/spaces/YOUR_HF_USERNAME/breastdetectnet
 - **Licence:** MIT (code and weights). The BUSI images keep their own terms.
 
@@ -89,6 +89,6 @@ print(dict(zip(["benign", "malignant", "normal"], model.predict(x)[0])))
   author  = {Hossain, Mahmud},
   title   = {BreastDetectNet: An Inception-Module CNN for Breast Cancer Classification from Ultrasound Images},
   year    = {2025},
-  url     = {https://github.com/YOUR_GITHUB_USERNAME/breastdetectnet}
+  url     = {https://github.com/mahmud-hossaiin/breastdetectnet}
 }
 ```
